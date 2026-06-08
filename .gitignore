@@ -29,7 +29,7 @@ Thumbs.db
 
 # Generated Reports
 *.pdf
-*.docx
+
 
 # Logs
 *.log
