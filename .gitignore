@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+.primetrade/
+primetrade/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Data Files (optional)
+# Uncomment if datasets should not be pushed
+# *.csv
+
+# Generated Reports
+*.pdf
+*.docx
+
+# Logs
+*.log
